@@ -6,5 +6,9 @@ app = Flask(__name__)
 def home():
     return "Welcome to my Flask Kubernetes Project!"
 
+@app.route("/about")
+def about():
+    return "This is the About page of my Flask Kubernetes Project."
+
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000)
